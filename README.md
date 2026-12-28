@@ -37,7 +37,7 @@ My focus is not technology for its own sake. I build systems that remain useful,
 ![Hotels](https://img.shields.io/badge/260%2B-Hotels-0A66C2?style=flat-square)
 ![Users](https://img.shields.io/badge/500%2B-Users-0A66C2?style=flat-square)
 ![Countries](https://img.shields.io/badge/10%2B-Countries-0A66C2?style=flat-square)
-![Products](https://img.shields.io/badge/4-Live_Products-0A66C2?style=flat-square)
+![Products](https://img.shields.io/badge/Live-Products-0A66C2?style=flat-square)
 
 </div>
 
@@ -151,17 +151,19 @@ DocPipe is an API-first document processing service built with Python and FastAP
 
 ### Enter once. Fill many.
 
-PDF4Fill is a multi-tenant platform for reusing structured data across PDF forms. Designed around reusable form templates, central data catalogs, visual field mapping and API-based PDF generation through DocPipe. Currently in development.
+PDF4Fill is a multi-tenant platform for reusing structured data across PDF forms. It combines reusable form templates, central data catalogs, visual field mapping and API-based PDF generation through DocPipe. The product website is online; access is available by request.
+
+[![Live Website](https://img.shields.io/badge/Visit-pdf4fill.com-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pdf4fill.com/)
 
 `PDF Automation` `Multi-Tenant SaaS` `Laravel` `REST API` `DocPipe`
 
 ---
 
-## MapBridge
+## 3adr
 
 ### Universal mapping and reference data platform
 
-MapBridge is a domain-independent platform for managing structured data, cross-system identifiers and mappings. Its configurable matrix model and REST API are designed to connect independent business applications. Currently in development.
+3adr is a domain-independent platform for managing structured data, cross-system identifiers and mappings. Its configurable matrix model and REST API are designed to connect independent business applications. Currently in development.
 
 `Data Integration` `Mapping` `Configurable Matrices` `Multi-Tenant` `REST API`
 
