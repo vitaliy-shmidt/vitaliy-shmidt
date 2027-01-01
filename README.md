@@ -37,7 +37,7 @@ My focus is not technology for its own sake. I build systems that remain useful,
 ![Hotels](https://img.shields.io/badge/260%2B-Hotels-0A66C2?style=flat-square)
 ![Users](https://img.shields.io/badge/500%2B-Users-0A66C2?style=flat-square)
 ![Countries](https://img.shields.io/badge/10%2B-Countries-0A66C2?style=flat-square)
-![Products](https://img.shields.io/badge/4-Live_Products-0A66C2?style=flat-square)
+![Products](https://img.shields.io/badge/5-Live_Products-0A66C2?style=flat-square)
 
 </div>
 
@@ -151,17 +151,17 @@ DocPipe is an API-first document processing service built with Python and FastAP
 
 ### Enter once. Fill many.
 
-PDF4Fill is a multi-tenant platform for reusing structured data across PDF forms. Designed around reusable form templates, central data catalogs, visual field mapping and API-based PDF generation through DocPipe. Currently in development.
+PDF4Fill is a multi-tenant platform for automating PDF forms. It combines reusable form templates, central data catalogs, visual field mapping and API-based PDF generation through DocPipe. Available online.
 
 `PDF Automation` `Multi-Tenant SaaS` `Laravel` `REST API` `DocPipe`
 
 ---
 
-## MapBridge
+## 3adr
 
 ### Universal mapping and reference data platform
 
-MapBridge is a domain-independent platform for managing structured data, cross-system identifiers and mappings. Its configurable matrix model and REST API are designed to connect independent business applications. Currently in development.
+3adr (formerly MapBridge) is a domain-independent platform for managing structured data, cross-system identifiers and mappings. Its configurable three-dimensional matrix model and REST API are designed to connect independent business applications. Currently in development.
 
 `Data Integration` `Mapping` `Configurable Matrices` `Multi-Tenant` `REST API`
 
@@ -174,6 +174,16 @@ MapBridge is a domain-independent platform for managing structured data, cross-s
 UEP Core is an experimental, domain-independent system for coordinating independent execution nodes through versioned protocols. It combines persistent scheduling, execution lifecycle management and a design for validation, audit history and recovery. Currently in early development.
 
 `Orchestration` `Scheduling` `Distributed Systems` `Laravel` `Protocol Design`
+
+---
+
+## Forecast Engine
+
+### Forecasting, scenario simulation and optimization
+
+Forecast Engine is an independent, domain-agnostic mathematical service for time-series forecasting, trend analysis, anomaly detection, scenario simulation and constrained optimization. Its stateless REST API supports reproducible calculations, model evaluation and integration with business applications. Available as a test version.
+
+`Forecasting` `Python` `FastAPI` `Statistics` `Optimization` `REST API`
 
 ---
 
